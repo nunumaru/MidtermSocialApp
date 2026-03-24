@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "837254089260",
+    "firebase_url": "https://social-media-app-9b946-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "social-media-app-9b946",
+    "storage_bucket": "social-media-app-9b946.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837254089260:android:f81d6727371af69ddd9f89",
+        "android_client_info": {
+          "package_name": "com.example.social_media_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7PLqEVA6M_92lHvcWZpCmbHFIp1Ozz8M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
